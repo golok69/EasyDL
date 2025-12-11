@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add to res/values/dimens.xml or create if it doesn't exist -->
+    <dimen name="dialog_margin">24dp</dimen>
+    <dimen name="dialog_padding">16dp</dimen>
+</resources>

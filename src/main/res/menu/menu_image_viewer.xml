@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_rotate_left"
+        android:title="@string/rotate_left"
+        android:icon="@drawable/ic_rotate_left_24"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_rotate_right"
+        android:title="@string/rotate_right"
+        android:icon="@drawable/ic_rotate_right_24"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_share"
+        android:title="@string/share"
+        android:icon="@drawable/ic_share_24"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_more"
+        android:title="@string/more"
+        android:icon="@drawable/ic_more_vert_24"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_info"
+        android:title="Info"
+        android:icon="@drawable/ic_info_24"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_edit"
+        android:title="Edit"
+        android:icon="@drawable/ic_edit_24"
+        app:showAsAction="ifRoom" />
+
+</menu>

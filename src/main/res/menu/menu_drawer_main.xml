@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- MAIN NAV ITEMS (reuse your existing strings) -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:title="@string/nav_home" />
+
+        <item
+            android:id="@+id/nav_status"
+            android:title="@string/nav_status" />
+
+        <item
+            android:id="@+id/nav_files"
+            android:title="@string/nav_files" />
+
+        <item
+            android:id="@+id/nav_settings"
+            android:title="@string/nav_settings" />
+    </group>
+
+    <!-- MY FILES TOOLS (you can later connect these to MyFilesFragment actions) -->
+    <item android:title="My Files tools">
+        <menu>
+            <item
+                android:id="@+id/nav_files_all"
+                android:title="All media" />
+            <item
+                android:id="@+id/nav_files_videos"
+                android:title="Videos only" />
+            <item
+                android:id="@+id/nav_files_audio"
+                android:title="Audio only" />
+            <item
+                android:id="@+id/nav_files_images"
+                android:title="Images only" />
+            <item
+                android:id="@+id/nav_files_albums"
+                android:title="Albums view" />
+        </menu>
+    </item>
+
+    <!-- OTHER -->
+    <item android:title="More">
+        <menu>
+            <item
+                android:id="@+id/nav_rate_app"
+                android:title="Rate this app" />
+            <item
+                android:id="@+id/nav_share_app"
+                android:title="Share app" />
+            <item
+                android:id="@+id/nav_about"
+                android:title="@string/about" />
+        </menu>
+    </item>
+
+</menu>

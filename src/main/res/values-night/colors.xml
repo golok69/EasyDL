@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ✅ DARK THEME COLOR OVERRIDES -->
+    <!-- Only colors that change in dark mode need to be here -->
+
+    <!-- Text colors for DARK theme -->
+    <color name="text_primary">#E6E1E5</color>
+    <color name="textPrimary">#E6E1E5</color>
+
+    <color name="text_secondary">#CAC4D0</color>
+    <color name="textSecondary">#CAC4D0</color>
+
+    <color name="text_tertiary">#938F99</color>
+    <color name="text_hint">#938F99</color>
+
+    <!-- Backgrounds for DARK theme -->
+    <color name="background_dark">#1C1B1F</color>
+    <color name="background_darker">#141318</color>
+    <color name="card_background">#2B2930</color>
+    <color name="surface_variant">#49454F</color>
+    <color name="divider_color">#3D3846</color>
+
+    <!-- Bottom nav for dark theme -->
+    <color name="bottom_nav_color_default">#CAC4D0</color>
+
+    <!-- Switch colors for dark theme -->
+    <color name="switch_track_off">#4D4D4D</color>
+
+</resources>

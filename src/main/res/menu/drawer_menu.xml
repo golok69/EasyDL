@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="Home" />
+
+        <item
+            android:id="@+id/nav_files"
+            android:icon="@drawable/ic_folder"
+            android:title="My Files" />
+
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="Settings" />
+    </group>
+
+    <!-- Settings & Tools -->
+    <item android:title="App Settings">
+        <menu>
+            <item
+                android:id="@+id/nav_download_settings"
+                android:icon="@drawable/ic_download"
+                android:title="Download Settings" />
+
+            <item
+                android:id="@+id/nav_notifications"
+                android:icon="@drawable/ic_notifications"
+                android:title="Notifications" />
+        </menu>
+    </item>
+
+    <!-- More Options -->
+    <item android:title="More">
+        <menu>
+            <item
+                android:id="@+id/nav_rate_app"
+                android:icon="@android:drawable/star_big_on"
+                android:title="Rate this app" />
+            <item
+                android:id="@+id/nav_share_app"
+                android:icon="@android:drawable/ic_menu_share"
+                android:title="Share app" />
+            <item
+                android:id="@+id/nav_about"
+                android:icon="@android:drawable/ic_menu_info_details"
+                android:title="About" />
+        </menu>
+    </item>
+</menu>
